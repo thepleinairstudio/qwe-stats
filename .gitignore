@@ -1,0 +1,26 @@
+# исходники и сборка — не публикуем (код закрыт: игрокам идёт только загрузчик и .dat)
+src/
+build.sh
+build.sh.*
+qwe_stats_core.src
+*.src
+*.bak
+*.devbak
+BRIEF.md
+TODO.md
+bak/
+test/
+tools/
+/icons/
+/mascot/
+/vip/
+/sets/
+# старый одиночный (открытый) скрипт — никогда в репо
+/QWE Stats.lua
+# данные игрока — НИКОГДА не в репо
+config/
+*.json.bak
+qwe_stats_core.dat.new
+/qwe_stats_core.dat
+*.zip
+__pycache__/
