@@ -1,9 +1,9 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "date": "06.12.2026",
   "file": "moonloader/QWE Stats.lua",
   "core": "moonloader/qwe_stats_core.dat",
-  "size": 744587,
+  "size": 733240,
   "loader": 4,
   "notes": [
     [
