@@ -24,3 +24,4 @@ qwe_stats_core.dat.new
 /qwe_stats_core.dat
 *.zip
 __pycache__/
+/art-src/
