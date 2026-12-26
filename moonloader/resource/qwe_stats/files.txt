@@ -97,6 +97,7 @@ icons/5788.png
 icons/5789.png
 icons/5823.png
 icons/6589.png
+icons/731.png
 icons/7357.png
 icons/7375.png
 icons/7434.png
