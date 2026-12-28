@@ -15,6 +15,9 @@ tools/
 /mascot/
 /vip/
 /sets/
+/biz/
+/art/
+/TWINS-PLAN.md
 # старый одиночный (открытый) скрипт — никогда в репо
 /QWE Stats.lua
 # данные игрока — НИКОГДА не в репо
@@ -25,3 +28,4 @@ qwe_stats_core.dat.new
 *.zip
 __pycache__/
 /art-src/
+preview/
