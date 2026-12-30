@@ -1,11 +1,15 @@
 {
-  "version": "2.2.1",
+  "version": "2.2.2",
   "date": "30.12.2026",
   "file": "moonloader/QWE Stats.lua",
   "core": "moonloader/qwe_stats_core.dat",
-  "size": 2001138,
+  "size": 2014949,
   "loader": 5,
   "notes": [
+    [
+      "2.2.2",
+      "Обновление базы знаний и обучение под новые версии."
+    ],
     [
       "2.2.1",
       "Мелкие исправления."
